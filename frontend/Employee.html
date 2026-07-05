@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yeni Kayıt</title>
+  <link rel="stylesheet" href="Employee.css" />
+</head>
+<body>
+
+  <button class="kisiekle" data-target="Employee.html" onclick="kisiekle()">Kişi Ekle</button>
+  <button class="izinekle" data-target="leave-add.html" onclick="izinekle()">İzin Ekle</button>
+  <button class="liste" data-target="leave-list.html" onclick="calisanlistele()">Çalışan Listesi</button>
+  <br><br>
+
+  <form class="formm" id="personForm">
+
+    <input type="text" name="name" placeholder="Ad" required />
+    <input type="text" name="surname" placeholder="Soyad" required />
+    <input type="text" maxlength="10" minlength="10" name="phone" placeholder="(555)-555-55-55" required />
+    <input type="text" name="email" placeholder="ex@gmail.com" required />
+    <input type="text" name="district" placeholder="İlçe" />
+    <input type="text" maxlength="11" minlength="11" name="identificationNumber" placeholder="Kimlik No" />
+
+    <button type="submit" class="kaydet">Kaydet</button>
+
+  </form><div id="responseMessage"></div>  
+
+  <script src="Employee.js"></script>
+
+  
+</body>
+</html>

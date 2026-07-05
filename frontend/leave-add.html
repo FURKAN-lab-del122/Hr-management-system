@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İzin Ekle</title>
+  <link rel="stylesheet" href="leave-add.css" />
+</head>
+
+
+<body>
+  <button class="kisiekle" data-target="Employee.html" onclick="kisiekle()">Kişi Ekle</button>
+  <button class="izinekle" data-target="leave-add.html" onclick="izinekle()">İzin Ekle</button>
+  <button class="liste" data-target="leave-list.html" onclick="calisanlistele()">Çalışan Listesi</button>
+  <br/><br />
+
+  <form id="izinForm">
+    <input type="text" name="name" placeholder="Ad" required />
+    <input type="text" name="surname" placeholder="Soyad" required />
+    <input type="text" maxlength="10" minlength="10" name="phone" placeholder="(555)-555-55-55" />
+    <input type="email" name="email" placeholder="ex@gmail.com" required/> 
+    <input type="date" name="startDate" required />
+    <input type="date" name="endDate" required />
+    <input type="number" name="izinGunSayisi" min="0" max="15" placeholder="İzin Günü Sayısı" required />
+    
+    <button type="submit" class="onayla">Onayla</button>
+
+  </form>
+
+  <div id="responseMessage"></div>
+
+  <script src="leave-add.js"></script>
+
+
+
+</body>
+</html>

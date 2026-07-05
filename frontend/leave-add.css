@@ -1,0 +1,160 @@
+  body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        background-image: linear-gradient(to right, #f5f7fa, #3d5d96);
+      }
+
+      .kisiekle{
+      background-color: black;
+      color: rgb(255, 255, 255);
+      padding: 12px 24px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      margin-right: 10px;
+      transition: background-color 0.5s ease;
+      }
+      
+      .kisiekle:hover{
+        background-color:#14d814;
+      }
+
+      .izinekle{
+      background-color: black;
+      color: rgb(255, 255, 255);
+      padding: 12px 24px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      margin-right: 10px;
+      transition: background-color 0.5s ease;
+      }
+      
+      .izinekle:hover{
+        background-color:  rgb(51, 139, 173);
+      }
+
+      .liste{
+      background-color: black;
+      color: rgb(255, 255, 255);
+      padding: 12px 24px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      margin-right: 10px;
+      transition: background-color 0.5s ease;
+      }
+    
+      .liste:hover{
+          background-color: #c20000;
+      }
+      
+      .onayla{
+      background-color: black;
+      color: rgb(255, 255, 255);
+      padding: 12px 24px;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 20px;
+      cursor: pointer;
+      transition: background-color 0.5s ease;
+      margin-left: 505px;
+      }
+      .onayla:hover{
+        background-color: #14d814;
+      }
+
+
+    .kisiekle.active {
+    background-color: rgb(60, 212, 47); 
+    color: white;
+  }
+
+  .izinekle.active {
+    background-color: rgb(51, 139, 173); 
+    color: white;
+  }
+
+  .liste.active {
+    background-color: #c20000; 
+    color: white;
+  }
+      
+    @media (max-width:768px){
+    body {
+      margin: 16px;
+    }
+
+    .container {
+      padding: 10px;
+    }
+
+    .kisiekle,
+    .izinekle,
+    .liste {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+    }
+
+
+    form {
+      margin-left: 0 !important;
+      max-width: 100%;
+    }
+
+    input {
+      font-size: 16px;
+      width: 100%;
+    }
+
+    .onayla {
+      width: 100%;
+      font-size: 16px;
+      padding: 12px;
+      margin-left: 0;
+    }
+  }
+
+      form {
+        background:rgb(179, 189, 221);
+        padding: 40px;
+        border-radius: 10px;
+        max-width: 600px;
+        margin-top: 30px;
+        margin-left: 290px;
+      }
+
+      input {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+
+      
+
+      .success, .error {
+        margin-top: 15px;
+        padding: 10px;
+        border-radius: 5px;
+      }
+
+      .success {
+        background-color: #d4edda;
+        color: #155724;
+      }
+
+      .error {
+        background-color: #f8d7da;
+        color: #721c24;
+      }

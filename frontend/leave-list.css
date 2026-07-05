@@ -1,0 +1,246 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-image: linear-gradient(to right, #ffffff, #727272);
+    }
+
+    h2 {
+      color: #333;
+    }
+    .isimbox{
+      margin-top: 20px;
+      max-width: 300px;
+      border-radius: 10px;
+      display: inline-flex;
+
+    }
+
+    .kisiekle{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 15px;
+    transition: background-color 0.5s ease;
+    }
+
+    .kisiekle:hover{
+      background-color: #14d814;
+    }
+
+    .izinekle{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 15px;
+    transition: background-color 0.5s ease;
+    }
+
+    .izinekle:hover{
+      background-color: rgb(51, 139, 173);
+    }
+
+
+    .liste{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 15px;
+    transition: background-color 0.5s ease;
+    }
+   
+    .liste:hover{
+        background-color: #c20000;
+    }
+    
+    .listele{
+      background-color: #000000;
+      color: white;
+      border-radius: 30px;
+      font-size: 20px;
+      font-weight: bold;
+      transition: background-color 0.5s ease;
+      padding: 12px 24px;
+      margin-top: 30px;
+      border: none;
+      cursor: pointer;
+    }
+    
+    .listele:hover{
+      background-color: rgb(77, 77, 77);
+    }
+     
+    .ara{
+      background-color: #000000;
+      color: white;
+      border-radius: 30px;
+      font-size: 20px;
+      font-weight: bold;
+      transition: background-color 0.5s ease;
+      padding: 12px 24px;
+      margin-left: 10px;
+      margin-top: 15px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .ara:hover{
+      background-color: #44c538;
+    }
+
+    .detaylar{
+    display: inline-block;
+    background-color: rgb(110, 110, 110);
+    color: rgb(255, 255, 255);
+    padding: 9px 36px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+    margin-left: 10px;
+    margin-bottom: 25px;
+    }
+
+    .detaylar:hover{
+      background-color: #14d814;
+    }
+    .table{
+      width:50%;
+      margin-top: 30px;
+    }
+
+    .sil-btn{
+    display: flex;
+    color: #ffffff;
+    gap: 10px;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    padding: 12px 60px;
+    background-color: #ff0000;
+    border-radius: 25px;
+    transition: background-color 0.5s ease;
+    display: inline-block;
+    margin-top: 30px;
+    margin-left: 20px;
+    }
+
+   .sil-btn:hover{
+    background-color: #000000;
+   }
+
+
+
+   /*butonda kalmasını istediğim kısım*/
+  .kisiekle.active {
+  background-color: rgb(60, 212, 47); 
+  color: white;
+}
+
+.izinekle.active {
+  background-color: rgb(51, 139, 173); 
+  color: white;
+}
+
+.liste.active {
+  background-color: #c20000; 
+  color: white;
+}
+
+  @media (max-width:768px){
+  body {
+    margin: 16px;
+  }
+
+  .kisiekle,
+  .izinekle,
+  .liste {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  input {
+    font-size: 16px;
+    width: 100%;
+  }
+}
+
+   table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden; /* köşeden taşanları gizlemek için */
+}
+
+th:first-child {
+  border-top-left-radius: 12px;
+}
+
+th:last-child {
+  border-top-right-radius: 12px;
+}
+
+tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+
+tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
+
+    form {
+      background:#eafbea;
+      padding: 60px;
+      border-radius: 10px;
+      max-width: 600px;
+      margin-top: 20px;
+    }
+
+    input {
+      display: block;
+      width: 40%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .success, .error {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    .success {
+      background-color: #d4edda;
+      color: #155724;
+    }
+
+    .error {
+      background-color: #f8d7da;
+      color: #721c24;
+    }
+
+
+    
